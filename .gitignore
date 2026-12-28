@@ -1,0 +1,24 @@
+# Python virtual environment (never commit)
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Personal trackers, schedules & private notes (keep local only)
+SCHEDULE.md
+PROJECT_STATE.md
+notes/
+
+# Local agent skills & secrets
+.agents/
+.env
+*.log
+
+# Temporary scratch files
+scratch*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
